@@ -1,0 +1,12 @@
+diff --git a/node_modules/better-auth/dist/plugins/mcp/index.mjs b/node_modules/better-auth/dist/plugins/mcp/index.mjs
+index 6e3436c..87a44da 100644
+--- a/node_modules/better-auth/dist/plugins/mcp/index.mjs
++++ b/node_modules/better-auth/dist/plugins/mcp/index.mjs
+@@ -165,6 +165,7 @@ const mcp = (options) => {
+ 						prompt: Array.from(newPromptSet).join(" ")
+ 					};
+ 				}
++				ctx.query = JSON.parse(cookie);
+ 				ctx.context.session = session;
+ 				return await authorizeMCPOAuth(ctx, opts);
+ 			})
