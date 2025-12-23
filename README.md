@@ -62,7 +62,7 @@ npm run inspector
 
 ## The Fix
 
-Run `npm run patch-package` to apply the patch.
+Run `npm run patch` to apply the patch.
 
 The patch is doing the following:
 

@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start -p 3007",
     "inspector": "npx @modelcontextprotocol/inspector mcp.json",
-    "db:migrate": "npx @better-auth/cli@latest db:migrate -y"
+    "db:migrate": "npx @better-auth/cli@latest db:migrate -y",
+    "patch": "npx patch-package"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.23.1",
